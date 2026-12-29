@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-router-lab"
+version = "0.1.0"
+description = "Zero-dependency Python CLI for simulating and evaluating hierarchical agent task routing between small/fast and frontier models under accuracy, latency, and cost constraints."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "kanbus23" }]
+keywords = ["ai-agents", "llm-agents", "model-routing", "llm-cascade", "python"]
+dependencies = []
+
+[project.scripts]
+agent-router-lab = "agent_router_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
